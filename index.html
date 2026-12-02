@@ -47,7 +47,7 @@
         /* --- HEADER & NEWS-BOX --- */
         header { 
             background: #2d5a27; color: white; padding: 1.5rem 1rem; 
-            display: flex; justify-content: center; align-items: center; 
+            display: flex; justify-content: space-between; align-items: center; 
             flex-wrap: wrap; gap: 20px; 
         }
 
@@ -313,7 +313,12 @@
 </button>
 
 <header>
+    <div class="news-box">
+        <h4>Ankündigungen</h4>
+        <span class="news-strong">Neue Termine folgen in Kürze</span>
+    </div>
     <img src="Bilder/logo.JPG" alt="Pferdesportverein Taura e.V." class="header-logo" onclick="startHorse()" loading="lazy">
+    <div class="header-spacer"></div>
 </header>
 
 <div id="horse-runner" class="running-horse">🐎</div>
