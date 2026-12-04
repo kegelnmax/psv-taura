@@ -5,11 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vielen Dank - PSV Taura e.V.</title>
     <style>
-        body { font-family: 'Segoe UI', sans-serif; text-align: center; padding: 50px; background-color: #f4f7f4; color: #333; }
-        .card { background: white; padding: 40px; border-radius: 12px; display: inline-block; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
-        h1 { color: #2d5a27; }
-        .btn { display: inline-block; margin-top: 20px; padding: 10px 20px; background: #2d5a27; color: white; text-decoration: none; border-radius: 6px; font-weight: bold; }
-        .btn:hover { background: #1e3d1a; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center; padding: 64px 20px; margin: 0;
+            background-color: #e7eee9; color: var(--text, #1c2420);
+            color: #1c2420;
+        }
+        .card {
+            background: #ffffff; color: #1c2420;
+            padding: 48px 36px; border-radius: 18px; display: inline-block;
+            box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+            border: 1px solid rgba(127,127,127,0.25); max-width: 520px;
+        }
+        h1 { color: #143d28; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .btn {
+            display: inline-block; margin-top: 20px; padding: 12px 22px;
+            background: #1b7a42; color: #ffffff;
+            text-decoration: none; border-radius: 999px; font-weight: bold;
+        }
+        .btn:hover { background: #145c32; color: #ffffff; }
+        .btn:focus-visible { outline: 3px solid #1b7a42; outline-offset: 3px; }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation: none !important; transition: none !important; }
+        }
+
     </style>
 </head>
 <body>
